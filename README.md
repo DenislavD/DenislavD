@@ -1,16 +1,15 @@
-## Hi there 👋
+## Python developer and AI consultant
 
-<!--
-**DenislavD/DenislavD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Some of my posts on AI:   [LinkedIn](https://www.linkedin.com/in/denislav-dimitrov-0b7312228/recent-activity/all/)
 
-Here are some ideas to get you started:
+Previous activity:        [Web development freelancer](https://www.freelancer.com/u/beFreeStudio)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured work (2016):     [Terrain 360 - a Street view app of US's parks and rivers](https://www.terrain360.com/)
+- Custom Street view from images with THREE.js
+- Advanced map trails, points, points of interest and geolocation with PostGIS and Mapbox
+- Complete back-end functionality for maintenance in PHP
+
+
+### Solving algorithms to keep my brain sharp
+
+[ ![Codewars](https://github.r2v.ch/codewars?user=justPAYit&hide_title=true&hide_clan=true&top_languages=true&theme=gradient_light) ](https://www.codewars.com/users/justPAYit)
