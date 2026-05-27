@@ -8,7 +8,9 @@ Featured work (2016):     [Terrain 360 - a Street view app of US's parks and riv
 - Custom Street view from images with THREE.js
 - Advanced map trails, points, points of interest and geolocation with PostGIS and Mapbox
 - Complete back-end functionality for maintenance in PHP
-
+ 
+Featured Python project (2026):  [Travel Journal](https://travel.aime.bg/)
+- Flask/SQLAlch app with auth, admin area, relational tagging, photo uploads, Redis caching, CD and tests
 
 ### Solving algorithms to keep my brain sharp
 
