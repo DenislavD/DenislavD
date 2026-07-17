@@ -4,7 +4,7 @@ Some of my posts on AI:   [LinkedIn](https://www.linkedin.com/in/denislav-dimitr
 
 Previous activity:        [Web development freelancer](https://www.freelancer.com/u/beFreeStudio)
 
-Featured work (2016):     [Terrain 360 - a Street view app of US's parks and rivers](https://www.terrain360.com/)
+Featured work (2016):     [Terrain 360 - a Street view app of the US parks and rivers](https://www.terrain360.com/)
 - Custom Street view from images with THREE.js
 - Advanced map trails, points, points of interest and geolocation with PostGIS and Mapbox
 - Complete back-end functionality for maintenance in PHP
